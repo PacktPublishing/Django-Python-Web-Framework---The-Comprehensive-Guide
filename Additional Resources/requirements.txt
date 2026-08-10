@@ -2,7 +2,7 @@ asgiref==3.8.1
 click==8.1.7
 colorama==0.4.6
 cssbeautifier==1.15.1
-Django==5.0.3
+Django==5.2.16
 django-bootstrap5==23.4
 django-fontawesome==1.0
 django-fontawesome-5==1.0.18
